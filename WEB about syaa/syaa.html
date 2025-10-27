@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABOUT SYAA</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: url('bgsyaa.jpg') no-repeat center center fixed;
+            background-size: cover;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            color: white;
+        }
+
+        .profile-card {
+            background: rgba(0, 0, 0, 0.5);
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: 0 0 25px #00ffff;
+        }
+
+        .link-box a {
+            display: inline-block;
+            text-decoration: none;
+            color: #00ffff;
+            font-weight: bold;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            padding: 10px 20px;
+            margin: 5px;
+            transition: 0.3s ease;
+            box-shadow: 0 0 10px rgba(0, 255, 255, 0.3);
+        }
+
+        .link-box a:hover {
+            color: #fff;
+            background: rgba(0, 255, 255, 0.3);
+            box-shadow: 0 0 20px #00ffff, 0 0 40px #00ffff;
+            transform: scale(1.05);
+        }
+
+        .container {
+            backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.1);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            border-radius: 25px;
+            padding: 30px;
+            width: 90%;
+            max-width: 400px;
+            text-align: center;
+            box-shadow: 0 0 25px rgba(0, 255, 255, 0.6),
+                0 0 45px rgba(0, 255, 255, 0.3);
+            transition: 0.3s;
+        }
+
+        .container:hover {
+            box-shadow: 0 0 35px rgba(0, 255, 255, 0.8),
+                0 0 65px rgba(0, 255, 255, 0.5);
+        }
+
+        .link-box {
+            display: flex;
+            align-items: center;
+            background: rgba(255, 255, 255, 0.15);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 15px;
+            padding: 12px 15px;
+            margin: 10px 0;
+            text-decoration: none;
+            color: white;
+            transition: all 0.3s ease;
+        }
+
+        .link-box:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: scale(1.03);
+            box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+        }
+
+
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid white;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+
+        h2 {
+            font-size: 1.2rem;
+            font-weight: 400;
+            margin-bottom: 25px;
+            color: #e0e0e0;
+            letter-spacing: 1px;
+        }
+
+        .icon {
+            width: 30px;
+            height: 30px;
+            margin-right: 12px;
+            border-radius: 8px;
+            object-fit: cover;
+        }
+
+        .link-text {
+            font-weight: 500;
+            letter-spacing: 0.5px;
+            font-size: 1rem;
+            text-align: left;
+        }
+
+        footer {
+            margin-top: 25px;
+            font-size: 0.8rem;
+            color: #ccc;
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                width: 95%;
+                padding: 20px;
+            }
+
+
+            .profile-img {
+                width: 100px;
+                height: 100px;
+            }
+
+            h1 {
+                font-size: 1.5rem;
+            }
+
+            h2 {
+                font-size: 1rem;
+            }
+
+            .link img {
+                padding: 10px;
+                font-size: 0.9rem;
+            }
+
+            .link img {
+                width: 22px;
+                height: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <img src="ppsya.jpg" alt="Profile" class="profile-img">
+        <h1>ABOUT SYAA</h1>
+        <h2>KEPO SAMA GUE?</h2>
+
+        <a href="https://www.tiktok.com/@syaanedyou?_t=ZS-90p9qLH0mMD&_r=1" class="link-box">
+            <img src="tiktok.jpg" class="icon" alt="TikTok">
+            <span class="link-text">TikTok Syaa</span>
+        </a>
+
+        <a href="https://www.instagram.com/mysticsyaa_?igsh=OTI5eTlwY3RhbXFx" class="link-box">
+            <img src="ig.jpg" class="icon" alt="Instagram">
+            <span class="link-text">Instagram Syaa</span>
+        </a>
+
+        <a href="https://youtube.com/@zxsy6925?si=WfEaXULwNueEVQ3H" class="link-box">
+            <img src="yt.jpg" class="icon" alt="YouTube">
+            <span class="link-text">YouTube Syaa</span>
+        </a>
+
+        <a href="https://discord.gg/HYuHFA6tEU" class="link-box">
+            <img src="dc.jpg" class="icon" alt="Discord">
+            <span class="link-text">Server Discord Syaa</span>
+        </a>
+
+        <a href="https://www.facebook.com/share/1BGvGrr7Tb/" class="link-box">
+            <img src="fb.jpg" class="icon" alt="Facebook">
+            <span class="link-text">Facebook Syaa</span>
+        </a>
+
+        <a href="https://whatsapp.com/channel/0029Vb6puqD3QxRt8E6wrA2B" class="link-box">
+            <img src="wa.jpg" class="icon" alt="Whatsapp">
+            <span class="link-text">Saluran Syaa</span>
+        </a>
+
+        <footer>© 2025 WEB FROM JESYAA TO ABOUT ME</footer>
+    </div>
+</body>
+
+</html>
